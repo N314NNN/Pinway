@@ -1,6 +1,8 @@
 # Pinway 1.3.2
 
-Pinway 是一款 macOS 原生定位测试工具。可以在地图上选点，将同一坐标发送给已连接的 iPhone 或 iPad 和本机 Mac，也可以绘制路线，在移动设备上模拟行进。
+Pinway 是一款虚拟定位修改软件。你可以在 Mac 上选取地图中的一点，将同一坐标应用到本机和已连接的 iPhone 或 iPad，也可以绘制路线，在移动设备上模拟移动。
+
+Pinway is a virtual location changer for macOS. Pick a point on the map to set the same location on your Mac and a connected iPhone or iPad, or draw a route to simulate movement on the mobile device.
 
 ## 构建与启动
 
